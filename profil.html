@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Profil - BiblioGuinée</title>
+    <link rel="stylesheet" href="styles/profil.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>BiblioGuinée</h1>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="bibliotheque-etudiants.html">Bibliothèque Étudiants</a></li>
+                <li><a href="profil.html" class="active">Mon Profil</a></li>
+                <li><a href="index.html">Déconnexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="profile-container">
+            <section class="profile-info">
+                <h2>Informations Personnelles</h2>
+                <div class="info-card">
+                    <div class="info-group">
+                        <label>Nom complet</label>
+                        <p>John Doe</p>
+                    </div>
+                    <div class="info-group">
+                        <label>Matricule</label>
+                        <p>12345</p>
+                    </div>
+                    <div class="info-group">
+                        <label>Département</label>
+                        <p>Sciences Économiques</p>
+                    </div>
+                    <div class="info-group">
+                        <label>Email</label>
+                        <p>john.doe@example.com</p>
+                    </div>
+                    <button class="btn-edit">Modifier le profil</button>
+                </div>
+            </section>
+
+            <section class="reading-history">
+                <h2>Historique de Lecture</h2>
+                <div class="history-list">
+                    <div class="history-item">
+                        <h4>Introduction à l'économie</h4>
+                        <p>Dernière lecture: 12/03/2024</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="history-item">
+                        <h4>Théories économiques modernes</h4>
+                        <p>Dernière lecture: 10/03/2024</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 30%"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="reviews-section">
+                <h2>Mes Avis et Commentaires</h2>
+                <div class="reviews-list">
+                    <div class="review-item">
+                        <div class="review-header">
+                            <h4>Introduction à l'économie</h4>
+                            <div class="rating">★★★★☆</div>
+                        </div>
+                        <p class="review-text">Un excellent livre pour comprendre les bases de l'économie. Les explications sont claires et bien structurées.</p>
+                        <div class="review-actions">
+                            <button class="btn-edit-review">Modifier</button>
+                            <button class="btn-delete-review">Supprimer</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-add-review">Ajouter un avis</button>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>À Propos</h3>
+                <p>La Bibliothèque Nationale de Guinée s'engage à promouvoir la culture et l'éducation à travers l'accès numérique aux ressources documentaires.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="#">Catalogue</a></li>
+                    <li><a href="#">Nouveautés</a></li>
+                    <li><a href="#">Événements</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>Email: contact@biblioguinee.gov.gn</li>
+                    <li>Téléphone: +224 XX XX XX XX</li>
+                    <li>Adresse: Conakry, République de Guinée</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Suivez-nous</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BiblioGuinée - Bibliothèque Nationale de Guinée | Tous droits réservés</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administration - BiblioGuinée</title>
+    <link rel="stylesheet" href="styles/admin.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>BiblioGuinée - Administration</h1>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#" class="active">Tableau de bord</a></li>
+                <li><a href="#">Déconnexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="dashboard-section">
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h3>Gestion des Livres</h3>
+                    <div class="upload-form">
+                        <h4>Ajouter un nouveau livre</h4>
+                        <form>
+                            <div class="form-group">
+                                <label for="titre">Titre du livre</label>
+                                <input type="text" id="titre" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="auteur">Auteur</label>
+                                <input type="text" id="auteur" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="categorie">Catégorie</label>
+                                <select id="categorie" required>
+                                    <option value="">Sélectionner une catégorie</option>
+                                    <option value="etudiant">Bibliothèque Étudiante</option>
+                                    <option value="public">Bibliothèque Publique</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="fichier">Fichier PDF</label>
+                                <input type="file" id="fichier" accept=".pdf" required>
+                            </div>
+                            <button type="submit" class="btn-submit">Ajouter le livre</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Gestion des Utilisateurs</h3>
+                    <div class="users-list">
+                        <div class="users-filter">
+                            <select>
+                                <option value="tous">Tous les utilisateurs</option>
+                                <option value="etudiants">Étudiants</option>
+                                <option value="public">Public</option>
+                            </select>
+                            <input type="search" placeholder="Rechercher un utilisateur...">
+                        </div>
+                        <table class="users-table">
+                            <thead>
+                                <tr>
+                                    <th>Nom</th>
+                                    <th>Type</th>
+                                    <th>Téléphone</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>John Doe</td>
+                                    <td>Étudiant</td>
+                                    <td>+224 123456789</td>
+                                    <td>
+                                        <button class="btn-action edit">Modifier</button>
+                                        <button class="btn-action delete">Supprimer</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 BiblioGuinée. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

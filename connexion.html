@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - BiblioGuinée</title>
+    <link rel="stylesheet" href="styles/connexion.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>BiblioGuinée</h1>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="connexion.html">Se Connecter</a></li>
+                <li><a href="inscription.html">S'inscrire</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="connexion-section">
+            <h2>Connexion</h2>
+            <div class="user-type-selection">
+                <h3>Êtes-vous étudiant ?</h3>
+                <div class="toggle-buttons">
+                    <button class="toggle-btn" data-type="etudiant">Oui</button>
+                    <button class="toggle-btn" data-type="non-etudiant">Non</button>
+                </div>
+            </div>
+
+            <form class="connexion-form etudiant-form">
+                <div class="form-group">
+                    <label for="matricule">Matricule*</label>
+                    <input type="text" id="matricule" name="matricule" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Mot de passe*</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="submit-btn">Se connecter</button>
+            </form>
+
+            <form class="connexion-form non-etudiant-form hidden">
+                <div class="form-group">
+                    <label for="telephone">Numéro de téléphone*</label>
+                    <input type="tel" id="telephone" name="telephone" required>
+                </div>
+                <div class="form-group">
+                    <label for="password-non-etudiant">Mot de passe*</label>
+                    <input type="password" id="password-non-etudiant" name="password" required>
+                </div>
+                <button type="submit" class="submit-btn">Se connecter</button>
+            </form>
+
+            <div class="form-footer">
+                <p>Pas encore inscrit ? <a href="inscription.html">Créer un compte</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>À Propos</h3>
+                <p>La Bibliothèque Nationale de Guinée s'engage à promouvoir la culture et l'éducation à travers l'accès numérique aux ressources documentaires.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="#">Catalogue</a></li>
+                    <li><a href="#">Nouveautés</a></li>
+                    <li><a href="#">Événements</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>Email: contact@biblioguinee.gov.gn</li>
+                    <li>Téléphone: +224 XX XX XX XX</li>
+                    <li>Adresse: Conakry, République de Guinée</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Suivez-nous</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BiblioGuinée - Bibliothèque Nationale de Guinée | Tous droits réservés</p>
+        </div>
+    </footer>
+</body>
+</html>
